@@ -1,0 +1,66 @@
+#first {
+  border: 2px solid red;
+  font-size: 50px;
+  width: 200px;
+  height: auto;
+  padding: 20px 40px 20px 50px;
+}
+
+/* first-letter first line before after */
+#first::first-letter {
+  color: red;
+}
+#second::first-line {
+  color: aqua;
+  background-color: orchid;
+}
+#first::before {
+  content: "😁";
+}
+#first::after {
+  content: "JS";
+  color: fuchsia;
+}
+/* font Properties */
+
+#first {
+  font-size: 56px;
+  font-style: italic;
+  /* font-weight: bolder; */
+  font-weight: 900;
+  font-family: "Playwrite HU";
+}
+.img {
+  height: 500px;
+  width: 500px;
+  background: url(download.jpeg);
+  background-repeat: no-repeat;
+}
+img {
+  border-radius: 20px;
+}
+/* 
+flex
+postions
+grid
+responsive design
+
+*/
+#second {
+  text-align: center;
+  text-transform: capitalize;
+}
+
+img {
+  width: 50px;
+  height: 50px;
+}
+#Container {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 15px;
+}
+a {
+  text-decoration: none;
+}
